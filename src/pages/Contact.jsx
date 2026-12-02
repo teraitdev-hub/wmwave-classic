@@ -77,13 +77,13 @@ const Contact = () => {
   return (
     <div>
       {/* Page Header */}
-      <section style={{ backgroundColor: '#f8fafc', padding: '50px 0 40px 0', borderBottom: '1px solid #e2e8f0' }}>
+      <section className="page-hero-section">
         <div className="container">
           <span className="section-eyebrow">Contact & Support</span>
-          <h1 style={{ fontSize: '2.5rem', color: '#0f2b48', marginTop: '8px', marginBottom: '16px' }}>
+          <h1 className="page-hero-title">
             Corporate Inquiries & Regional Office
           </h1>
-          <p style={{ fontSize: '1.15rem', color: '#475569', maxWidth: '800px', lineHeight: '1.7' }}>
+          <p className="page-hero-subtitle">
             Connect with our hardware sales engineers, solutions architects, and technical support team in Bengaluru.
           </p>
         </div>
@@ -92,9 +92,9 @@ const Contact = () => {
       {/* Main Grid: Form + Office Information */}
       <section className="section">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 0.8fr', gap: '48px', alignItems: 'flex-start' }}>
+          <div className="contact-main-grid">
             {/* Left: Contact Form */}
-            <div className="card" style={{ padding: '36px' }}>
+            <div className="card contact-form-card">
               <h2 style={{ fontSize: '1.5rem', color: '#0f2b48', marginBottom: '8px' }}>
                 Request a Proposal or Technical Consultation
               </h2>
@@ -118,7 +118,7 @@ const Contact = () => {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit}>
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+                  <div className="contact-form-row">
                     <div className="form-group">
                       <label className="form-label">Full Name *</label>
                       <input 
@@ -146,7 +146,7 @@ const Contact = () => {
                     </div>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+                  <div className="contact-form-row">
                     <div className="form-group">
                       <label className="form-label">Phone Number *</label>
                       <input 
@@ -173,7 +173,7 @@ const Contact = () => {
                     </div>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+                  <div className="contact-form-row">
                     <div className="form-group">
                       <label className="form-label">Department to Contact</label>
                       <select 

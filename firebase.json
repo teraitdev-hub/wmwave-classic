@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "wmwave-classic",
+    "site": "wmwave",
     "public": "dist",
     "ignore": [
       "firebase.json",

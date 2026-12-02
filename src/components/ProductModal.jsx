@@ -23,6 +23,7 @@ const ProductModal = ({ product, onClose }) => {
 
   return (
     <div 
+      className="modal-overlay"
       style={{
         position: 'fixed',
         top: 0,
@@ -33,8 +34,7 @@ const ProductModal = ({ product, onClose }) => {
         zIndex: 2000,
         display: 'flex',
         alignItems: 'center',
-        justifyContent: 'center',
-        padding: '20px'
+        justifyContent: 'center'
       }}
       onClick={onClose}
     >
@@ -55,8 +55,8 @@ const ProductModal = ({ product, onClose }) => {
       >
         {/* Modal Header */}
         <div 
+          className="modal-header"
           style={{
-            padding: '16px 24px',
             borderBottom: '1px solid #e2e8f0',
             display: 'flex',
             alignItems: 'center',
@@ -89,8 +89,8 @@ const ProductModal = ({ product, onClose }) => {
         </div>
 
         {/* Modal Body */}
-        <div style={{ padding: '24px', overflowY: 'auto', flex: 1 }}>
-          <div style={{ display: 'grid', gridTemplateColumns: '260px 1fr', gap: '24px', marginBottom: '24px' }}>
+        <div className="modal-body" style={{ overflowY: 'auto', flex: 1 }}>
+          <div className="product-modal-grid">
             <div 
               style={{
                 border: '1px solid #e2e8f0',
@@ -163,17 +163,7 @@ const ProductModal = ({ product, onClose }) => {
         </div>
 
         {/* Modal Footer */}
-        <div 
-          style={{
-            padding: '16px 24px',
-            borderTop: '1px solid #e2e8f0',
-            background: '#f8fafc',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '12px'
-          }}
-        >
+        <div className="modal-footer">
           <div style={{ fontSize: '0.85rem', color: '#64748b' }}>
             Direct assistance: <a href="tel:+917348838833" style={{ color: '#0284c7', fontWeight: '600' }}>+91 7348838833</a>
           </div>

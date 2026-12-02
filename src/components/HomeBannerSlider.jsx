@@ -10,22 +10,16 @@ const HomeBannerSlider = () => {
       id: 'brand',
       type: 'logo',
       content: (
-        <div style={{ textAlign: 'center', padding: '40px 20px', maxWidth: '880px', margin: '0 auto' }}>
+        <div className="banner-brand-slide">
           <img 
             src="/assets/images/logo.png" 
             alt="WMWave" 
-            style={{ 
-              maxWidth: '520px', 
-              width: '100%', 
-              height: 'auto', 
-              margin: '0 auto 20px auto', 
-              display: 'block'
-            }} 
+            className="banner-brand-logo"
           />
-          <h2 style={{ color: '#0f2b48', fontSize: '1.75rem', fontWeight: '700', marginBottom: '14px', letterSpacing: '-0.01em' }}>
+          <h2 className="banner-brand-title">
             Enterprise Workforce Management & Physical Access Control
           </h2>
-          <p style={{ color: '#475569', fontSize: '1.0625rem', maxWidth: '640px', margin: '0 auto 24px auto', lineHeight: '1.6' }}>
+          <p className="banner-brand-desc">
             Certified eSSL biometric hardware, AI visible light facial recognition, automatic boom barriers, and cloud sync infrastructure.
           </p>
           <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
@@ -102,15 +96,7 @@ const HomeBannerSlider = () => {
       }}
     >
       <div 
-        className="container"
-        style={{
-          position: 'relative',
-          minHeight: '420px',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center',
-          padding: '28px 0 40px 0'
-        }}
+        className="container banner-slider-container"
       >
         {/* Slide Content Display (Clean White Theme, Zero Stretching) */}
         {active.type === 'logo' ? (
@@ -146,16 +132,14 @@ const HomeBannerSlider = () => {
         <button
           onClick={handlePrev}
           aria-label="Previous Banner"
+          className="banner-arrow-btn banner-arrow-prev"
           style={{
             position: 'absolute',
-            left: '12px',
             top: '50%',
             transform: 'translateY(-50%)',
             backgroundColor: '#ffffff',
             border: '1px solid #cbd5e1',
             borderRadius: '50%',
-            width: '42px',
-            height: '42px',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -181,16 +165,14 @@ const HomeBannerSlider = () => {
         <button
           onClick={handleNext}
           aria-label="Next Banner"
+          className="banner-arrow-btn banner-arrow-next"
           style={{
             position: 'absolute',
-            right: '12px',
             top: '50%',
             transform: 'translateY(-50%)',
             backgroundColor: '#ffffff',
             border: '1px solid #cbd5e1',
             borderRadius: '50%',
-            width: '42px',
-            height: '42px',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',

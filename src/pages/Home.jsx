@@ -86,15 +86,15 @@ const Home = () => {
       <HomeBannerSlider />
 
       {/* Hero Section */}
-      <section style={{ backgroundColor: '#ffffff', padding: '60px 0 50px 0', borderBottom: '1px solid #e2e8f0' }}>
+      <section className="home-hero-section">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: '1.15fr 0.85fr', gap: '48px', alignItems: 'center' }}>
+          <div className="home-hero-grid">
             <div>
               <span className="section-eyebrow">Enterprise Workforce & Physical Security</span>
-              <h1 style={{ fontSize: '2.75rem', color: '#0f2b48', lineHeight: '1.2', marginBottom: '20px' }}>
+              <h1 className="home-hero-title">
                 Corporate Biometric Systems & Cloud Access Infrastructure
               </h1>
-              <p style={{ fontSize: '1.125rem', color: '#475569', lineHeight: '1.7', marginBottom: '32px' }}>
+              <p className="home-hero-desc">
                 WMWave provides enterprise-grade biometric time attendance, AI facial recognition terminals, automated barrier gates, and secure cloud synchronization engineered for zero downtime and effortless multi-branch scalability.
               </p>
 
@@ -109,18 +109,18 @@ const Home = () => {
               </div>
 
               {/* Key Trust Stats */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '16px', paddingTop: '24px', borderTop: '1px solid #e2e8f0' }}>
+              <div className="home-hero-stats">
                 <div>
-                  <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#0f2b48' }}>45+</div>
-                  <div style={{ fontSize: '0.8125rem', color: '#64748b' }}>Certified Hardware Models</div>
+                  <div className="home-stat-value">45+</div>
+                  <div className="home-stat-label">Certified Hardware Models</div>
                 </div>
                 <div>
-                  <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#0f2b48' }}>&lt; 0.5s</div>
-                  <div style={{ fontSize: '0.8125rem', color: '#64748b' }}>Verification Speed</div>
+                  <div className="home-stat-value">&lt; 0.5s</div>
+                  <div className="home-stat-label">Verification Speed</div>
                 </div>
                 <div>
-                  <div style={{ fontSize: '1.5rem', fontWeight: '800', color: '#0f2b48' }}>99.9%</div>
-                  <div style={{ fontSize: '0.8125rem', color: '#64748b' }}>Platform Uptime SLA</div>
+                  <div className="home-stat-value">99.9%</div>
+                  <div className="home-stat-label">Platform Uptime SLA</div>
                 </div>
               </div>
             </div>
@@ -170,7 +170,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '20px' }}>
+          <div className="home-industries-grid">
             {industries.map((ind, i) => {
               const IconComp = ind.icon;
               return (
@@ -200,7 +200,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: '24px' }}>
+          <div className="home-solutions-grid">
             {solutions.map((sol, idx) => (
               <div key={idx} className="card card-hover" style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
                 <div style={{ height: '160px', overflow: 'hidden', borderRadius: '6px', marginBottom: '16px', background: '#f8fafc', border: '1px solid #f1f5f9' }}>
@@ -236,7 +236,7 @@ const Home = () => {
             </Link>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '24px' }}>
+          <div className="products-grid">
             {featuredProducts.map(product => (
               <ProductCard 
                 key={product.id} 
@@ -259,7 +259,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '20px' }}>
+          <div className="home-arch-grid">
             <div className="card" style={{ borderTop: '4px solid #0f2b48' }}>
               <div style={{ fontSize: '0.8125rem', fontWeight: '800', color: '#0284c7', marginBottom: '8px' }}>STEP 01</div>
               <h4 style={{ fontSize: '1rem', color: '#0f2b48', marginBottom: '8px' }}>Edge Identification</h4>
@@ -296,9 +296,9 @@ const Home = () => {
       </section>
 
       {/* Corporate Call to Action */}
-      <section style={{ backgroundColor: '#0f2b48', color: '#ffffff', padding: '60px 0' }}>
+      <section className="home-cta-section">
         <div className="container" style={{ textAlign: 'center', maxWidth: '800px' }}>
-          <h2 style={{ color: '#ffffff', fontSize: '2.1rem', marginBottom: '16px' }}>
+          <h2 className="home-cta-title">
             Ready to Modernize Your Enterprise Workforce Infrastructure?
           </h2>
           <p style={{ color: '#cbd5e1', fontSize: '1.05rem', lineHeight: '1.7', marginBottom: '32px' }}>

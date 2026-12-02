@@ -86,13 +86,13 @@ const FAQ = () => {
   return (
     <div>
       {/* Page Header */}
-      <section style={{ backgroundColor: '#f8fafc', padding: '50px 0 40px 0', borderBottom: '1px solid #e2e8f0' }}>
+      <section className="page-hero-section">
         <div className="container">
           <span className="section-eyebrow">Help & Knowledge Base</span>
-          <h1 style={{ fontSize: '2.5rem', color: '#0f2b48', marginTop: '8px', marginBottom: '16px' }}>
+          <h1 className="page-hero-title">
             Frequently Asked Questions
           </h1>
-          <p style={{ fontSize: '1.15rem', color: '#475569', maxWidth: '800px', lineHeight: '1.7' }}>
+          <p className="page-hero-subtitle">
             Technical specifications, cloud synchronization protocols, network security standards, and deployment guidelines for WMWave systems.
           </p>
 
@@ -156,10 +156,10 @@ const FAQ = () => {
                   }}
                 >
                   <button
+                    className="faq-item-trigger"
                     onClick={() => toggleAccordion(idx)}
                     style={{
                       width: '100%',
-                      padding: '18px 24px',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'space-between',
@@ -184,7 +184,7 @@ const FAQ = () => {
                   </button>
 
                   {isOpen && (
-                    <div style={{ padding: '20px 24px', borderTop: '1px solid #e2e8f0', backgroundColor: '#ffffff' }}>
+                    <div className="faq-item-body" style={{ borderTop: '1px solid #e2e8f0', backgroundColor: '#ffffff' }}>
                       <p style={{ fontSize: '0.95rem', color: '#334155', lineHeight: '1.8', margin: 0 }}>
                         {faq.a}
                       </p>
@@ -202,7 +202,7 @@ const FAQ = () => {
           </div>
 
           {/* Still Have Questions Box */}
-          <div className="card" style={{ marginTop: '48px', backgroundColor: '#f0f9ff', borderColor: '#bae6fd', padding: '32px', textAlign: 'center' }}>
+          <div className="card faq-cta-card" style={{ marginTop: '48px', backgroundColor: '#f0f9ff', borderColor: '#bae6fd', textAlign: 'center' }}>
             <h3 style={{ fontSize: '1.35rem', color: '#0f2b48', marginBottom: '8px' }}>
               Have Specific Technical or Procurement Questions?
             </h3>

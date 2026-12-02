@@ -136,13 +136,13 @@ const Blogs = () => {
   return (
     <div>
       {/* Page Header */}
-      <section style={{ backgroundColor: '#f8fafc', padding: '50px 0 40px 0', borderBottom: '1px solid #e2e8f0' }}>
+      <section className="page-hero-section">
         <div className="container">
           <span className="section-eyebrow">Corporate Insights</span>
-          <h1 style={{ fontSize: '2.5rem', color: '#0f2b48', marginTop: '8px', marginBottom: '16px' }}>
+          <h1 className="page-hero-title">
             Case Studies, Whitepapers & Industry Guides
           </h1>
-          <p style={{ fontSize: '1.15rem', color: '#475569', maxWidth: '800px', lineHeight: '1.7' }}>
+          <p className="page-hero-subtitle">
             In-depth technical documentation, real-world customer deployment studies, and best practices for enterprise workforce management and physical security engineering.
           </p>
         </div>
@@ -151,7 +151,7 @@ const Blogs = () => {
       {/* Articles Grid */}
       <section className="section">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(360px, 1fr))', gap: '30px' }}>
+          <div className="blogs-grid">
             {blogArticles.map((article) => (
               <div key={article.id} className="card card-hover" style={{ display: 'flex', flexDirection: 'column', height: '100%', padding: '0', overflow: 'hidden' }}>
                 <div style={{ height: '200px', overflow: 'hidden', background: '#f8fafc', position: 'relative' }}>
@@ -170,7 +170,7 @@ const Blogs = () => {
                 </div>
 
                 <div style={{ padding: '24px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                  <div style={{ display: 'flex', gap: '16px', fontSize: '0.8125rem', color: '#64748b', marginBottom: '10px' }}>
+                  <div className="blog-meta-row">
                     <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
                       <Calendar size={13} /> {article.date}
                     </span>
@@ -205,6 +205,7 @@ const Blogs = () => {
       {/* Article Reader Modal */}
       {activeArticle && (
         <div 
+          className="modal-overlay"
           style={{
             position: 'fixed',
             top: 0,
@@ -215,8 +216,7 @@ const Blogs = () => {
             zIndex: 2000,
             display: 'flex',
             alignItems: 'center',
-            justifyContent: 'center',
-            padding: '20px'
+            justifyContent: 'center'
           }}
           onClick={() => setActiveArticle(null)}
         >
@@ -234,7 +234,7 @@ const Blogs = () => {
             }}
             onClick={(e) => e.stopPropagation()}
           >
-            <div style={{ padding: '16px 24px', borderBottom: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: '#f8fafc' }}>
+            <div className="modal-header" style={{ borderBottom: '1px solid #e2e8f0', display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: '#f8fafc' }}>
               <div>
                 <span className="badge badge-primary">{activeArticle.category}</span>
                 <span style={{ fontSize: '0.8125rem', color: '#64748b', marginLeft: '12px' }}>{activeArticle.date}</span>
@@ -247,8 +247,8 @@ const Blogs = () => {
               </button>
             </div>
 
-            <div style={{ padding: '32px', overflowY: 'auto', flex: 1, lineHeight: '1.8', color: '#334155' }}>
-              <h2 style={{ fontSize: '1.75rem', color: '#0f2b48', marginBottom: '20px' }}>
+            <div className="blog-modal-body">
+              <h2 className="blog-modal-title">
                 {activeArticle.title}
               </h2>
 
@@ -262,7 +262,7 @@ const Blogs = () => {
               />
             </div>
 
-            <div style={{ padding: '16px 24px', borderTop: '1px solid #e2e8f0', background: '#f8fafc', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+            <div className="blog-modal-footer">
               <span style={{ fontSize: '0.85rem', color: '#64748b' }}>
                 Want to implement this solution in your facility?
               </span>

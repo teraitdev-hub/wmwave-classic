@@ -18,13 +18,13 @@ const About = () => {
   return (
     <div>
       {/* Page Header */}
-      <section style={{ backgroundColor: '#f8fafc', padding: '50px 0 40px 0', borderBottom: '1px solid #e2e8f0' }}>
+      <section className="page-hero-section">
         <div className="container">
           <span className="section-eyebrow">About WMWave</span>
-          <h1 style={{ fontSize: '2.5rem', color: '#0f2b48', marginTop: '8px', marginBottom: '16px' }}>
+          <h1 className="page-hero-title">
             Enterprise Workforce & Physical Security Technology
           </h1>
-          <p style={{ fontSize: '1.15rem', color: '#475569', maxWidth: '800px', lineHeight: '1.7' }}>
+          <p className="page-hero-subtitle">
             We design, distribute, and support enterprise-grade biometric hardware, high-throughput automated barriers, and push-based cloud workforce infrastructure for mission-critical facilities across India.
           </p>
         </div>
@@ -33,7 +33,7 @@ const About = () => {
       {/* Corporate Overview */}
       <section className="section">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 0.8fr', gap: '48px', alignItems: 'center' }}>
+          <div className="about-overview-grid">
             <div>
               <h2 style={{ fontSize: '1.85rem', color: '#0f2b48', marginBottom: '20px' }}>
                 Engineering Reliability for Modern Enterprises
@@ -45,7 +45,7 @@ const About = () => {
                 WMWave bridges the gap between precision physical security hardware and robust enterprise software. By deploying edge-intelligent terminals that push verified transactions in real-time over TLS-encrypted sockets, our systems eliminate manual attendance reconciliation, eradicate buddy punching, and streamline payroll processing.
               </p>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+              <div className="about-highlights-grid">
                 <div style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
                   <CheckCircle size={20} style={{ color: '#0284c7', flexShrink: 0, marginTop: '2px' }} />
                   <div>
@@ -110,7 +110,7 @@ const About = () => {
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
+          <div className="about-pillars-grid">
             <div className="card">
               <div style={{ width: '44px', height: '44px', background: '#e0f2fe', color: '#0284c7', borderRadius: '6px', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '16px' }}>
                 <Cpu size={24} />
@@ -147,7 +147,7 @@ const About = () => {
       {/* Leadership & Support SLA */}
       <section className="section">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '32px' }}>
+          <div className="about-sla-grid">
             <div className="card" style={{ borderLeft: '4px solid #0f2b48' }}>
               <h3 style={{ fontSize: '1.25rem', color: '#0f2b48', marginBottom: '14px' }}>
                 Enterprise Deployment & Turnkey Support

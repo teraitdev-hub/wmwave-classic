@@ -32,13 +32,13 @@ const Services = () => {
   return (
     <div>
       {/* Page Header */}
-      <section style={{ backgroundColor: '#f8fafc', padding: '50px 0 40px 0', borderBottom: '1px solid #e2e8f0' }}>
+      <section className="page-hero-section">
         <div className="container">
           <span className="section-eyebrow">Enterprise Services</span>
-          <h1 style={{ fontSize: '2.5rem', color: '#0f2b48', marginTop: '8px', marginBottom: '16px' }}>
+          <h1 className="page-hero-title">
             Cloud Workforce & Physical Access Services
           </h1>
-          <p style={{ fontSize: '1.15rem', color: '#475569', maxWidth: '800px', lineHeight: '1.7' }}>
+          <p className="page-hero-subtitle">
             Fully managed cloud modules engineered to integrate seamlessly with our certified hardware terminals, automating workforce administration and securing critical infrastructure.
           </p>
         </div>
@@ -47,7 +47,7 @@ const Services = () => {
       {/* Main Services Navigation & Detail View */}
       <section className="section">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: '320px 1fr', gap: '36px', alignItems: 'flex-start' }}>
+          <div className="services-layout-grid">
             {/* Left Sidebar: Service Selector */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
               <div style={{ padding: '12px 16px', background: '#0f2b48', color: '#ffffff', borderRadius: '6px', fontWeight: '700', fontSize: '0.9rem', letterSpacing: '0.04em' }}>
@@ -98,14 +98,14 @@ const Services = () => {
             </div>
 
             {/* Right Panel: Active Service Details */}
-            <div className="card" style={{ padding: '36px' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '16px' }}>
+            <div className="card service-detail-card">
+              <div className="service-detail-header">
                 <div style={{ padding: '12px', background: '#e0f2fe', borderRadius: '8px', color: '#0284c7' }}>
                   <ActiveIcon size={32} />
                 </div>
                 <div>
                   <span className="badge badge-primary">Enterprise Service Module</span>
-                  <h2 style={{ fontSize: '1.85rem', color: '#0f2b48', marginTop: '4px' }}>
+                  <h2 className="service-detail-title">
                     {activeService.name}
                   </h2>
                 </div>
@@ -143,7 +143,7 @@ const Services = () => {
               <h3 style={{ fontSize: '1.25rem', color: '#0f2b48', marginBottom: '16px' }}>
                 Key Functional Capabilities
               </h3>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '12px', marginBottom: '28px' }}>
+              <div className="service-capabilities-grid">
                 {activeService.features && activeService.features.map((feat, index) => (
                   <div key={index} style={{ display: 'flex', alignItems: 'flex-start', gap: '8px', padding: '10px 14px', background: '#f8fafc', borderRadius: '6px', border: '1px solid #f1f5f9' }}>
                     <CheckCircle2 size={16} style={{ color: '#0284c7', flexShrink: 0, marginTop: '2px' }} />
@@ -153,7 +153,7 @@ const Services = () => {
               </div>
 
               {/* Benefits & Industries */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', paddingTop: '20px', borderTop: '1px solid #e2e8f0', marginBottom: '32px' }}>
+              <div className="service-meta-grid">
                 <div>
                   <h4 style={{ fontSize: '0.95rem', color: '#0f2b48', marginBottom: '6px' }}>Business Value</h4>
                   <p style={{ fontSize: '0.875rem', color: '#64748b', lineHeight: '1.6' }}>
@@ -169,7 +169,7 @@ const Services = () => {
               </div>
 
               {/* CTA Row */}
-              <div style={{ display: 'flex', gap: '14px', alignItems: 'center' }}>
+              <div className="service-cta-row">
                 <Link to={`/contact?service=${encodeURIComponent(activeService.name)}`} className="btn btn-primary">
                   Request Solution Demonstration
                 </Link>
@@ -185,7 +185,7 @@ const Services = () => {
       {/* Comprehensive SLA Guarantee Banner */}
       <section className="section-bg" style={{ padding: '48px 0' }}>
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
+          <div className="services-sla-grid">
             <div style={{ textAlign: 'center' }}>
               <div style={{ fontSize: '1.75rem', fontWeight: '800', color: '#0f2b48', marginBottom: '4px' }}>99.9% Uptime</div>
               <p style={{ fontSize: '0.875rem', color: '#64748b', margin: 0 }}>High-availability multi-zone cloud infrastructure</p>

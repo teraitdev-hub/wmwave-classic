@@ -77,13 +77,13 @@ const Products = () => {
   return (
     <div>
       {/* Page Header */}
-      <section style={{ backgroundColor: '#f8fafc', padding: '50px 0 36px 0', borderBottom: '1px solid #e2e8f0' }}>
+      <section className="page-hero-section page-hero-section--compact">
         <div className="container">
           <span className="section-eyebrow">Hardware Catalog</span>
-          <h1 style={{ fontSize: '2.5rem', color: '#071A35', marginTop: '8px', marginBottom: '12px' }}>
+          <h1 className="page-hero-title" style={{ color: '#071A35', marginBottom: '12px' }}>
             Enterprise Products & Hardware Devices
           </h1>
-          <p style={{ fontSize: '1.1rem', color: '#475569', maxWidth: '850px', lineHeight: '1.6' }}>
+          <p className="page-hero-subtitle" style={{ maxWidth: '850px' }}>
             Browse our complete range of 46 certified biometric terminals, AI facial scanners, high-speed barrier gates, walk-through detectors, and pedestrian flap turnstiles.
           </p>
 
@@ -168,7 +168,7 @@ const Products = () => {
           </div>
 
           {/* Results Metadata Bar */}
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px', gap: '12px', flexWrap: 'wrap' }}>
             <div style={{ fontSize: '0.9375rem', color: '#475569' }}>
               Showing <strong>{filteredProducts.length}</strong> of <strong>{allProducts.length}</strong> products
               {searchTerm && <span> for &ldquo;{searchTerm}&rdquo;</span>}
@@ -196,7 +196,7 @@ const Products = () => {
 
           {/* Product Grid */}
           {filteredProducts.length > 0 ? (
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '24px' }}>
+            <div className="products-grid">
               {filteredProducts.map(product => (
                 <ProductCard 
                   key={product.uniqueKey || `${product.id}-${product.subcategoryId}`} 
